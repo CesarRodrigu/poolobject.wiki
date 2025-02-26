@@ -4,7 +4,7 @@ A lo largo de los diferentes "runs" en la acción de CI (Java CI with Maven), no
 En caso de que se hubieran detectado fallos inicialmente y luego corregido, aquí se especifica cuántos se encontraron y cómo se resolvieron. 
 Inicialmente se detectaron 2 fallos en la prueba testAcquireReusable, los cuales fueron corregidos en el commit abc123. Tras esa corrección, todas las ejecuciones de CI han finalizado sin errores.
 
-5.El proceso de integración continua realizado ha sido de calidad? 
+5. El proceso de integración continua realizado ha sido de calidad? 
 
 La compilación y las pruebas se ejecutan sin errores en cada push al repositorio.
 La cobertura de código (66%) muestra que existe un conjunto razonable de pruebas automatizadas que validan la funcionalidad principal.
