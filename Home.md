@@ -1,28 +1,6 @@
-Welcome to the poolobject wiki!
-
-# Enunciado
-
-En la práctica se va simular un pequeño desarrollo de un producto software para realizar mediciones sobre él.
-El objetivo es establecer un caso de estudio dummy que sirva para caracterizar y evaluar tanto el producto
-desarrollado como el proceso colaborativo seguido. En concreto el producto software es un código de test
-y el proceso es el análisis de la cobertura de pruebas en el tiempo. <br/>
-*<h4> (a) Descripción del caso de estudio*
-Dado un código de ejemplo del patrón diseño creacional Pool Object, se debe crear una batería de pruebas tal
-que las coberturas de sus clases sean del 100%. El código de las clases se puede obtener en el repositorio
-https://github.com/clopezno/poolobject. La batería de pruebas JUnit debe estar contenida en la clase
-test.java.ubu.gii.dass.c01.ReuseblePoolTest.java
-
-# Objetivos
-
-- Comprender, aplicar y analizar técnicas de medición sobre *entidades de productos software
-relacionados con conjuntos de pruebas de software e integración continua* <br/>
-- Comprender, aplicar y analizar medidas relacionadas sobre *entidades de proceso y recursos de
-prueba del software e integración continua* 
-
-
-# Preguntas:
-1. [¿Se ha realizado trabajo en equipo?](https://github.com/CesarRodrigu/poolobject/wiki/Informe-de-Actividad,-Pruebas-y-Cobertura)
-2. [¿Tiene calidad el conjunto de pruebas disponibles?](https://github.com/CesarRodrigu/poolobject/wiki/Informe-de-Actividad,-Pruebas-y-Cobertura)
-3. [¿Cuál es el esfuerzo invertido en realizar la actividad?](https://github.com/CesarRodrigu/poolobject/wiki/Informe-de-Actividad,-Pruebas-y-Cobertura)
-4. [¿Cuál es el número de fallos encontrados en el código original?](https://github.com/CesarRodrigu/poolobject/wiki/Informe-de-Actividad,-Pruebas-y-Cobertura-2)
-5. [¿El proceso de integración continua realizado ha sido de calidad?](https://github.com/CesarRodrigu/poolobject/wiki/Informe-de-Actividad,-Pruebas-y-Cobertura-2)
+Bienvenido a las tareas colaborativas de calidad y medidas del software
+Autores:
+- @CesarRodrigu - César Rodríguez Villagrá
+- @cnunez1 - Christian Andrés Núñez Duque
+- @Tibbitea - Beatrice Izabel Toth
+- @Miiaalll - Salomiia Luhova
