@@ -3,22 +3,22 @@
 |----------------------	|------------------------------------------------------------	|
 | Propósito            	| ¿Cuantos lenguajes de programación soporta la herramienta? 	|
 | Método de aplicación 	| Contar los distintos lenguajes que soporta.                	|
-| Medición fórmula     	| **X = LEN** <br>**LEN** = número de lenguajes soportados   	|
+| Medición fórmula     	| **X = LENG**<br>**LENG** = número de lenguajes soportados   	|
 | Interpretación       	| 0 <= X Mayor cantidad implica mejor compatibilidad.        	|
-| Tipo escala          	| Escala discreta.                                           	|
+| Tipo escala          	| Escala Absoluta.                                           	|
 | Tipo medida          	| LEN = Count                                                	|
 | Fuente de medición   	| Documentación oficial de la herramienta.                   	|
 
 
-| Nombre medida 2      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| REP                  	| Integración con repositorios de gestión de proyectos                                              	|
+|----------------------	|---------------------------------------------------------------------------------------------------	|
+| Propósito            	| ¿Qué repositorios se pueden analizar en la herramienta?                                           	|
+| Método de aplicación 	| Contar los distintos repositorios que que soporta la herramienta.                                 	|
+| Medición fórmula     	| **X = REPO**<br>**REPO** = Número de proveedores de repositorios distintos compatible.                    	|
+| Interpretación       	| 0 <= X <br>Mayor cantidad implica mayor compatibilidad con distintos proveedores de repositorios. 	|
+| Tipo escala          	| Absoluta                                                                                          	|
+| Tipo medida          	| REPO = Count                                                                                      	|
+| Fuente de medición   	| Documentación oficial de la herramienta.                                                          	|
 
 
 | Nombre medida 3      | 						  |

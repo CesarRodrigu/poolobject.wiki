@@ -1,7 +1,7 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
 | LEN	         |        | 	[9](https://hub.codebeat.co/docs/language-supported)     |		        |	        | 
-| Nombre medida2	         |        | 	     |		        |	        | 
+| REP	         |        | 	[3](https://hub.codebeat.co/docs/linking-with-githubbitbucket)     |		        |	        | 
 | Nombre medida3	         |        | 	     |		        |	        | 
 | Nombre medida4	         |        | 	     |		        |	        | 
 | Nombre medida5	         |        | 	     |		        |	        | 
