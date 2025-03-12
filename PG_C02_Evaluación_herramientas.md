@@ -1,11 +1,11 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| LEN	         |        | 	[9](https://hub.codebeat.co/docs/language-supported)     |		        |	        | 
+| LEN	         | [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/) | [9](https://hub.codebeat.co/docs/language-supported)     |		        |	        | 
 | REP	         |        | 	[3](https://hub.codebeat.co/docs/linking-with-githubbitbucket)     |		        |	        | 
-| IoC	         |        | 	[True](https://hub.codebeat.co/docs/do-you-provide-self-hosted-on-premises-solutions)     |		        |	        | 
-| Nombre medida4	         |        | 	     |		        |	        | 
-| Nombre medida5	         |        | 	     |		        |	        | 
-| Nombre medida6	         |        | 	     |		        |	        | 
+| IoC	         | [False](https://docs.codacy.com/repositories-configure/local-analysis/client-side-tools/) | 	[True](https://hub.codebeat.co/docs/do-you-provide-self-hosted-on-premises-solutions)     |		        |	         
+| NMC	         | [5](https://docs.codacy.com/faq/code-analysis/which-metrics-does-codacy-calculate/) | 	     |		        |	        | 
+| NCHAR	         |        | 	     |		        |	        | 
+| RIH	         | [True](https://docs.codacy.com/repositories-configure/codacy-configuration-file/)       | 	     |		        |	        | 
 | Nombre medida7	         |        | 	     |		        |	        | 
 | Nombre medida8	         |        | 	     |		        |	        | 
 | Nombre medida9	         |        | 	     |		        |	        | 
