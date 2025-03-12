@@ -14,7 +14,7 @@
 |----------------------	|---------------------------------------------------------------------------------------------------	|
 | Propósito            	| ¿Qué repositorios se pueden analizar en la herramienta?                                           	|
 | Método de aplicación 	| Contar los distintos repositorios que que soporta la herramienta.                                 	|
-| Medición fórmula     	| **X = REPO**<br>**REPO** = Número de proveedores de repositorios distintos compatible.                    	|
+| Medición fórmula     	| **X = REPO**<br>**REPO** = Número de proveedores de repositorios distintos compatible.                |
 | Interpretación       	| 0 <= X <br>Mayor cantidad implica mayor compatibilidad con distintos proveedores de repositorios. 	|
 | Tipo escala          	| Absoluta                                                                                          	|
 | Tipo medida          	| REPO = Count                                                                                      	|
@@ -32,39 +32,39 @@
 | Fuente de medición   	| Documentación oficial de la herramienta.                                                            	|
 
 
-| Nombre medida 4      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| NMC                  | Número de métricas de código que calcula					                 	|
+|----------------------|--------------------------------------------------------------------------------------------------------|
+| Propósito            | ¿Cuántas métricas de código calcula?                                                                   |
+| Método de aplicación | Contar el número de métricas de código calculadas.                                                     |
+| Medición fórmula     | **X = NUM_METR**<br>NUM_METR = Número de métricas de código.                                           |
+| Interpretación       | 0 <= X <br>Mayor cantidad implica mayor número de métricas de código calculadas. 			|
+| Tipo escala          | Nominal                                                                                                |
+| Tipo medida          | NUM_METR = Count                                                                                       |
+| Fuente de medición   | Documentación oficial de la herramienta.                                                            	|
 
 
-| Nombre medida 5      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| NCHAR                | Número de características ISO/IEC 25000 					                 	|
+|----------------------|--------------------------------------------------------------------------------------------------------|
+| Propósito            | ¿Cuántas características del modelo de calidad ISO/IEC 25000 sigue?                                    |
+| Método de aplicación | Contar las características que sigue.                                                                  |
+| Medición fórmula     | **X = CHAR**<br>CHAR = Número de características.                                                      |
+| Interpretación       | 0 <= X <= 8 <br>Mayor cantidad implica mayor número de características que sigue. 			|
+| Tipo escala          | Nominal                                                                                                |
+| Tipo medida          | CHAR = Count                                                                                           |
+| Fuente de medición   | La propia herramienta.                                                                          	|
 
 
-| Nombre medida 6      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| RIH                  | Configuración de reglas/issue/heurísticas de calidad						        |
+|----------------------|--------------------------------------------------------------------------------------------------------|
+| Propósito            | ¿Se puede configurar reglas, issues o heurísticas de calidad?                                          |
+| Método de aplicación | Comprobar si se puede configurar alguna regla, issue o heurística.                                     |
+| Medición fórmula     | **X = REG**<br>**REG** = Si permite configurar reglas.                                          	|
+| Interpretación       | X = (True or False) <br>True -> Si permite configurar reglas.<br>False -> En caso contrario. 		|
+| Tipo escala          | Nominal                                                                                             	|
+| Tipo medida          | REG = Bool(True/False)                                                                          	|
+| Fuente de medición   | Documentación oficial de la herramienta.                                                            	|
 
-| Nombre medida 7     | 						  |
+| Nombre medida 7      | 						  |
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
