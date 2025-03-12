@@ -21,15 +21,15 @@
 | Fuente de medición   	| Documentación oficial de la herramienta.                                                          	|
 
 
-| Nombre medida 3      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| IoC                  	| Herramienta independiente o sólo accesible desde servicio on cloud                                  	|
+|----------------------	|-----------------------------------------------------------------------------------------------------	|
+| Propósito            	| ¿La herramienta es sólo accesible desde el cloud?                                                   	|
+| Método de aplicación 	| Comprobar si solo es accesible desde el cloud, o por el contrario, se puede acceder independiente.  	|
+| Medición fórmula     	| **X = O_CLOUD**<br>**O_CLOUD** = Si es sólo accesible desde el cloud.                               	|
+| Interpretación       	| X = (True or False) <br>True -> Si sólo es accesible desde el cloud.<br>False -> En caso contrario. 	|
+| Tipo escala          	| Nominal                                                                                             	|
+| Tipo medida          	| O_CLOUD = Bool(True/False)                                                                          	|
+| Fuente de medición   	| Documentación oficial de la herramienta.                                                            	|
 
 
 | Nombre medida 4      | 						  |
