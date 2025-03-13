@@ -99,11 +99,11 @@
 |----------------------|--------------------------|
 | Propósito            | ¿La herramienta permite gestionar revisiones manuales y marcar falsos positivos?|
 | Método de aplicación | Comprobar si la herramienta tiene funciones para revisión manual y gestión de falsos positivos. |
-| Medición fórmula     | X = GRM**GRM = (True/False)                         |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Medición fórmula     | X = GRM<br>GRM = (True/False)                         |
+| Interpretación       | X = True → Sí, permite gestionar revisiones y falsos positivos.<br>X = False → No, no permite gestionar revisiones ni falsos positivos. |
+| Tipo escala          | Nominal         |
+| Tipo medida          | GRM = Bool (True/False)                    |
+| Fuente de medición   | Documentación oficial de la herramienta.             |
 
 | LTI | ¿Qué tipo de licencia tiene la aplicación? |
 |----------------------|--------------------------|
