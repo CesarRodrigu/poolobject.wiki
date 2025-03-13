@@ -1,15 +1,18 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| LEN	         | [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/) | [9](https://hub.codebeat.co/docs/language-supported)     |		        |	  [36](https://docs.sonarsource.com/sonarqube-cloud/advanced-setup/languages/overview/)      | 
-| REP	         |        | 	[3](https://hub.codebeat.co/docs/linking-with-githubbitbucket)     |		        |	  [4](https://docs.sonarsource.com/sonarqube-cloud/administering-sonarcloud/advanced-administration/)      | 
-| IoC	         | [False](https://docs.codacy.com/repositories-configure/local-analysis/client-side-tools/) | 	[True](https://hub.codebeat.co/docs/do-you-provide-self-hosted-on-premises-solutions)     |		        |	   [False](https://www.sonarsource.com/products/sonarqube/downloads/)        |     
-| NMC	         | [5](https://docs.codacy.com/faq/code-analysis/which-metrics-does-codacy-calculate/) | [10](https://hub.codebeat.co/docs/muting-individual-issues#metric-keys)	     |		        |	        | 
-| NCHAR	         |        | 	     |		        |	        | 
-| RIH	         | [True](https://docs.codacy.com/repositories-configure/codacy-configuration-file/)       | [True](https://hub.codebeat.co/docs/metrics-customization)	     |		        |	        | 
-| Nombre medida7	         |        | 	     |		        |	        | 
-| Nombre medida8	         |        | 	     |		        |	        | 
-| Nombre medida9	         |        | 	     |		        |	        | 
-| Nombre medida10	         |        | 	     |		        |	        | 
-| Nombre medida11	         |        | 	     |		        |	        | 
+| **LEN**                    | [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/) | [9](https://hub.codebeat.co/docs/language-supported) | [11](https://docs.codeclimate.com/docs/supported-languages-for-maintainability) | [36](https://docs.sonarsource.com/sonarqube-server/10.8/analyzing-source-code/languages/overview/) |
+| **REP**                    |        | [3](https://hub.codebeat.co/docs/linking-with-githubbitbucket) | [3](https://docs.codeclimate.com/docs/github) | [4](https://docs.sonarsource.com/sonarqube-server/10.8/devops-platform-integration/github-integration/introduction/) |
+| **IoC**                    | [False](https://docs.codacy.com/repositories-configure/local-analysis/client-side-tools/) | [True](https://hub.codebeat.co/docs/do-you-provide-self-hosted-on-premises-solutions) | [True](https://docs.codeclimate.com/docs/maintainability) | [True](https://docs.sonarsource.com/sonarqube-server/10.8/setup-and-upgrade/install-the-server/) |
+| **NMC**                    | [5](https://docs.codacy.com/faq/code-analysis/which-metrics-does-codacy-calculate/) | [10](https://hub.codebeat.co/docs/muting-individual-issues#metric-keys) | [10](https://docs.codeclimate.com/docs/maintainability) | |
+| **NCHAR**                  |        |          | [6](https://docs.codeclimate.com/docs/maintainability) |  |
+| **RIH**                    | [True](https://docs.codacy.com/repositories-configure/codacy-configuration-file/) | [True](https://hub.codebeat.co/docs/metrics-customization) | [True](https://docs.codeclimate.com/docs/configuring-your-analysis) | |
+| **EXP**                    |        |          | [True](https://docs.codeclimate.com/docs/exporting-data) | |
+| **IND**                    |        |          | [5](https://docs.codeclimate.com/docs/understanding-your-repositorys-health) |  |
+| **TDEB**                   |        |          | [True](https://docs.codeclimate.com/docs/technical-debt) |  |
+| **REV**                    |        |          | [True](https://docs.codeclimate.com/docs/marking-issues-as-wont-fix-or-invalid) |  |
+| **LIC**                    |        |          | [MIT](https://github.com/codeclimate/codeclimate/blob/master/LICENSE) | |
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
+
+
+
