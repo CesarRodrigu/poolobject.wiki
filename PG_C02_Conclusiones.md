@@ -1,5 +1,5 @@
 ## Conclusiones SonarQube
-
+SonarQube es una herramienta potente y altamente configurable para el análisis de calidad del código. Soporta una gran variedad de lenguajes de programación y ofrece métricas detalladas como vulnerabilidades, code smells, cobertura y deuda técnica. Su integración con GitHub, GitLab y Bitbucket facilita su uso en entornos CI/CD. Además, permite personalizar reglas y estándares de calidad según las necesidades del proyecto. Aunque es más completa que otras herramientas, su configuración inicial puede ser más compleja y requiere más recursos. Aun así, es una opción sólida para equipos que buscan un análisis profundo y detallado del código.
 
 ## Conclusiones Codebeat
 Codebeat es una herramienta de medición de calidad simple que es muy fácil y rápido de usar y configurar para un nuevo proyecto. Sin embargo, deja mucho que desear en cuanto al soporte de lenguajes de programación y el número de métricas que proporciona, ya que, no soporta muchos lenguajes, y dependiendo del lenguaje tiene soporte para cobertura de test o no. 
