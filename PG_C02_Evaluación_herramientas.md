@@ -9,7 +9,7 @@
 | **EXP**                    | [1](https://docs.codacy.com/codacy-api/examples/obtaining-current-issues-in-repositories/)       |   [0](https://hub.codebeat.co/docs/test-coverage-reports) | [1](https://docs.codeclimate.com/docs/exporting-data) | |
 | **IND**                    | [4](https://docs.codacy.com/repositories/repository-dashboard/)  |    [1](https://hub.codebeat.co/docs/gpa-explained)      | [5](https://docs.codeclimate.com/docs/understanding-your-repositorys-health) |  |
 | **TDEB**                   | [True](https://blog.codacy.com/technical-debt)  |   [False](https://hub.codebeat.co/docs)       | [True](https://docs.codeclimate.com/docs/technical-debt) |  |
-| **GRM**                    | [True](https://docs.codacy.com/repositories/issues/#ignoring-and-managing-issues)  |          | [True](https://docs.codeclimate.com/docs/marking-issues-as-wont-fix-or-invalid) |  |
+| **GRM**                    | [True](https://docs.codacy.com/repositories/issues/#ignoring-and-managing-issues)  | [True](https://hub.codebeat.co/docs/muting-issues-from-the-ui)         | [True](https://docs.codeclimate.com/docs/marking-issues-as-wont-fix-or-invalid) |  |
 | **LTI**                    | [Apache](https://github.com/codacy/docs/blob/master/LICENSE) |          | [MIT](https://github.com/codeclimate/codeclimate/blob/master/LICENSE) | |
 
 
