@@ -36,9 +36,9 @@
 |----------------------|--------------------------------------------------------------------------------------------------------|
 | Propósito            | ¿Cuántas métricas de código calcula?                                                                   |
 | Método de aplicación | Contar el número de métricas de código calculadas.                                                     |
-| Medición fórmula     | **X = NUM_METR**<br>NUM_METR = Número de métricas de código.                                           |
+| Medición fórmula     | **X = NUM_METR**<br>**NUM_METR*= Número de métricas de código.                                         |
 | Interpretación       | 0 <= X <br>Mayor cantidad implica mayor número de métricas de código calculadas. 			|
-| Tipo escala          | Nominal                                                                                                |
+| Tipo escala          | Absoluta                                                                                               |
 | Tipo medida          | NUM_METR = Count                                                                                       |
 | Fuente de medición   | Documentación oficial de la herramienta.                                                            	|
 
@@ -47,9 +47,9 @@
 |----------------------|--------------------------------------------------------------------------------------------------------|
 | Propósito            | ¿Cuántas características del modelo de calidad ISO/IEC 25000 sigue?                                    |
 | Método de aplicación | Contar las características que sigue.                                                                  |
-| Medición fórmula     | **X = CHAR**<br>CHAR = Número de características.                                                      |
+| Medición fórmula     | **X = CHAR**<br>**CHAR** = Número de características.                                                  |
 | Interpretación       | 0 <= X <= 8 <br>Mayor cantidad implica mayor número de características que sigue. 			|
-| Tipo escala          | Nominal                                                                                                |
+| Tipo escala          | Absoluta                                                                                               |
 | Tipo medida          | CHAR = Count                                                                                           |
 | Fuente de medición   | La propia herramienta.                                                                          	|
 
