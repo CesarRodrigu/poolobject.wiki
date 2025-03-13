@@ -6,7 +6,7 @@
 | Medición fórmula     	| **X = LENG**<br>**LENG** = número de lenguajes soportados   	|
 | Interpretación       	| 0 <= X Mayor cantidad implica mejor compatibilidad.        	|
 | Tipo escala          	| Escala Absoluta.                                           	|
-| Tipo medida          	| LEN = Count                                                	|
+| Tipo medida          	| LENG = Count                                                	|
 | Fuente de medición   	| Documentación oficial de la herramienta.                   	|
 
 
