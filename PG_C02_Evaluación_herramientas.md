@@ -6,7 +6,7 @@
 | **NMC**                    | [5](https://docs.codacy.com/faq/code-analysis/which-metrics-does-codacy-calculate/) | [10](https://hub.codebeat.co/docs/muting-individual-issues#metric-keys) | [10](https://docs.codeclimate.com/docs/maintainability) | |
 | **NCHAR**                  |        |          | [6](https://docs.codeclimate.com/docs/maintainability) |  |
 | **RIH**                    | [True](https://docs.codacy.com/repositories-configure/codacy-configuration-file/) | [True](https://hub.codebeat.co/docs/metrics-customization) | [True](https://docs.codeclimate.com/docs/configuring-your-analysis) | |
-| **EXP**                    |        |          | [True](https://docs.codeclimate.com/docs/exporting-data) | |
+| **EXP**                    |        |   [0](https://hub.codebeat.co/docs/test-coverage-reports)       | [True](https://docs.codeclimate.com/docs/exporting-data) | |
 | **IND**                    |        |          | [5](https://docs.codeclimate.com/docs/understanding-your-repositorys-health) |  |
 | **TDEB**                   |        |          | [True](https://docs.codeclimate.com/docs/technical-debt) |  |
 | **GRM**                    |        |          | [True](https://docs.codeclimate.com/docs/marking-issues-as-wont-fix-or-invalid) |  |
