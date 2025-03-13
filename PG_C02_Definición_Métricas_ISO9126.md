@@ -64,35 +64,36 @@
 | Tipo medida          | REG = Bool(True/False)                                                                          	|
 | Fuente de medición   | Documentación oficial de la herramienta.                                                            	|
 
-| Nombre medida 7      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| EXP                   | Exportación de resultados (CSV/HTML/XML)                                                  |
+|---------------------- |-------------------------------------------------------------------------------------------|
+| Propósito             | ¿En qué formatos se pueden exportar los resultados?                                       |
+| Método de aplicación  | Verificar si la herramienta permite exportar resultados en los formatos mencionados.      |
+| Medición fórmula      | **X = EXP_FORMATS**<br>**EXP_FORMATS** = Número de formatos de exportación soportados.    |
+| Interpretación        | 0 <= X <br>Mayor cantidad implica mayor flexibilidad en la exportación de resultados.     |
+| Tipo escala           | Absoluta                                                                                   |
+| Tipo medida           | EXP_FORMATS = Count                                                                       |
+| Fuente de medición    | Documentación oficial de la herramienta.                                                  |
 
-| Nombre medida 8     | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| IND                   | Número de indicadores gráficos con los que trabaja                                        |
+|---------------------- |-------------------------------------------------------------------------------------------|
+| Propósito             | ¿Cuántos tipos de indicadores gráficos utiliza la herramienta?                            |
+| Método de aplicación  | Contar el número de indicadores gráficos que se pueden visualizar en la herramienta.      |
+| Medición fórmula      | **X = GRAPH_IND**<br>**GRAPH_IND** = Número de indicadores gráficos soportados.           |
+| Interpretación        | 0 <= X <br>Mayor cantidad implica mayor capacidad de análisis visual.                     |
+| Tipo escala           | Absoluta                                                                                   |
+| Tipo medida           | GRAPH_IND = Count                                                                         |
+| Fuente de medición    | Documentación oficial de la herramienta.                                                  |
 
-| Nombre medida 9     | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| TDEB                  | ¿Analiza la deuda técnica?                                                                 |
+|---------------------- |-------------------------------------------------------------------------------------------|
+| Propósito             | ¿La herramienta es capaz de analizar la deuda técnica del código?                         |
+| Método de aplicación  | Verificar si la herramienta tiene funcionalidad para analizar la deuda técnica.           |
+| Medición fórmula      | **X = TECH_DEBT**<br>**TECH_DEBT** = Si permite el análisis de deuda técnica.             |
+| Interpretación        | X = (True or False) <br>True -> Si permite el análisis.<br>False -> En caso contrario.     |
+| Tipo escala           | Nominal                                                                                     |
+| Tipo medida           | TECH_DEBT = Bool(True/False)                                                               |
+| Fuente de medición    | Documentación oficial de la herramienta.                                                  |
+
 
 | GRM     | ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?|
 |----------------------|--------------------------|
