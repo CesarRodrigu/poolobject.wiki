@@ -99,8 +99,7 @@
 |----------------------|--------------------------|
 | Propósito            | ¿La herramienta permite gestionar revisiones manuales y marcar falsos positivos?|
 | Método de aplicación | Comprobar si la herramienta tiene funciones para revisión manual y gestión de falsos positivos. |
-| Medición fórmula     | X = GRM 
-                         GRM = (True/False)                         |
+| Medición fórmula     | X = GRM GRM = (True/False)                         |
 | Interpretación       |                          |
 | Tipo escala          |                          |
 | Tipo medida          |                          |
