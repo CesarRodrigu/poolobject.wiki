@@ -107,10 +107,10 @@
 
 | LTI | ¿Qué tipo de licencia tiene la aplicación? |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |  ¿Bajo qué tipo de licencia se distribuye la herramienta?                        |
+| Método de aplicación | Consultar la documentación oficial o el repositorio del proyecto para identificar el tipo de licencia (GPL, MIT, Apache, etc.).                         |
+| Medición fórmula     | X = LTI<br>LTI = Tipo de licencia (ej. MIT, GPL, Apache, etc.)                         |
+| Interpretación       | Se clasifica según la licencia identificada. Algunas licencias permiten uso y modificación libre, mientras que otras pueden tener restricciones.                         |
+| Tipo escala          |Categórica                          |
+| Tipo medida          | LTI = String (Nombre de la licencia)                         |
+| Fuente de medición   | Documentación oficial de la herramienta o archivo de licencia en el repositorio.                         |
