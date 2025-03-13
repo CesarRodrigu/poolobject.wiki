@@ -99,7 +99,7 @@
 |----------------------|--------------------------|
 | Propósito            | ¿La herramienta permite gestionar revisiones manuales y marcar falsos positivos?|
 | Método de aplicación | Comprobar si la herramienta tiene funciones para revisión manual y gestión de falsos positivos. |
-| Medición fórmula     | X = GRM<br>GRM = (True/False)                         |
+| Medición fórmula     | **X = GRM**<br>**GRM** = (True/False)                         |
 | Interpretación       | X = True → Sí, permite gestionar revisiones y falsos positivos.<br>X = False → No, no permite gestionar revisiones ni falsos positivos. |
 | Tipo escala          | Nominal         |
 | Tipo medida          | GRM = Bool (True/False)                    |
@@ -109,7 +109,7 @@
 |----------------------|--------------------------|
 | Propósito            |  ¿Bajo qué tipo de licencia se distribuye la herramienta?                        |
 | Método de aplicación | Consultar la documentación oficial o el repositorio del proyecto para identificar el tipo de licencia (GPL, MIT, Apache, etc.).                         |
-| Medición fórmula     | X = LTI<br>LTI = Tipo de licencia (ej. MIT, GPL, Apache, etc.)                         |
+| Medición fórmula     | **X = LTI**<br>**LTI** = Tipo de licencia (ej. MIT, GPL, Apache, etc.)                         |
 | Interpretación       | Se clasifica según la licencia identificada. Algunas licencias permiten uso y modificación libre, mientras que otras pueden tener restricciones.                         |
 | Tipo escala          |Categórica                          |
 | Tipo medida          | LTI = String (Nombre de la licencia)                         |
