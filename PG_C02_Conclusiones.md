@@ -16,3 +16,6 @@ Code Climate es una herramienta sólida para el análisis de mantenibilidad del 
 
 
 ## Conclusión de general 
+Entre todas las herramientas analizadas, SonarQube es la más completa y potente debido a su amplia compatibilidad con 36 lenguajes, su capacidad para detectar vulnerabilidades, code smells, cobertura de pruebas y deuda técnica, y su alto nivel de personalización. Aunque requiere más configuración, su profundidad de análisis la hace ideal para proyectos grandes y equipos que buscan un control exhaustivo de la calidad del código.
+
+En comparación, Code Climate, Codacy y Codebeat son más fáciles de configurar y usar, pero tienen menos métricas y menor compatibilidad con lenguajes. Code Climate es útil para evaluar mantenibilidad, Codacy ofrece una buena experiencia visual y rápida integración, y Codebeat es ideal para proyectos pequeños. Sin embargo, para un análisis profundo y detallado, SonarQube sigue siendo la mejor opción.
