@@ -94,7 +94,7 @@
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
-| Nombre medida 10     | 						  |
+| Nombre medida 10     | ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?|
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
@@ -104,7 +104,7 @@
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
-| Nombre medida 11     | 						  |
+| Nombre medida 11     | ¿Qué tipo de licencia tiene la aplicación? |
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
