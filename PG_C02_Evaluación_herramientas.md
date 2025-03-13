@@ -3,9 +3,9 @@
 | LEN	         | [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/) | [9](https://hub.codebeat.co/docs/language-supported)     |		        |	        | 
 | REP	         |        | 	[3](https://hub.codebeat.co/docs/linking-with-githubbitbucket)     |		        |	        | 
 | IoC	         | [False](https://docs.codacy.com/repositories-configure/local-analysis/client-side-tools/) | 	[True](https://hub.codebeat.co/docs/do-you-provide-self-hosted-on-premises-solutions)     |		        |	         
-| NMC	         | [5](https://docs.codacy.com/faq/code-analysis/which-metrics-does-codacy-calculate/) | 	     |		        |	        | 
+| NMC	         | [5](https://docs.codacy.com/faq/code-analysis/which-metrics-does-codacy-calculate/) | [10](https://hub.codebeat.co/docs/muting-individual-issues#metric-keys)	     |		        |	        | 
 | NCHAR	         |        | 	     |		        |	        | 
-| RIH	         | [True](https://docs.codacy.com/repositories-configure/codacy-configuration-file/)       | 	     |		        |	        | 
+| RIH	         | [True](https://docs.codacy.com/repositories-configure/codacy-configuration-file/)       | [True](https://hub.codebeat.co/docs/metrics-customization)	     |		        |	        | 
 | Nombre medida7	         |        | 	     |		        |	        | 
 | Nombre medida8	         |        | 	     |		        |	        | 
 | Nombre medida9	         |        | 	     |		        |	        | 
