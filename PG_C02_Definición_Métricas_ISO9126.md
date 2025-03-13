@@ -104,7 +104,7 @@
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
-| Nombre medida 11     | 						  |
+| Nombre medida 11     | ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación? |
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
