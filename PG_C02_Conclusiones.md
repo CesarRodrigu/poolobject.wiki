@@ -12,6 +12,7 @@ Es una herramienta especialmente para proyectos pequeños (que se realicen en al
 
 ## Conclusiones Code Climate
 
+Code Climate es una herramienta sólida para el análisis de mantenibilidad del código, con soporte para 11 lenguajes y métricas clave como complejidad ciclomática, duplicación y deuda técnica. Su integración con GitHub, GitLab y Bitbucket facilita su uso en entornos de CI/CD. Sin embargo, su capacidad de exportación es limitada y su enfoque está más orientado a la mantenibilidad que a la detección de vulnerabilidades. Comparado con SonarQube, tiene menos métricas y compatibilidad con menos lenguajes, pero sigue siendo una buena opción para equipos que buscan simplicidad y automatización en el análisis de código.
 
 
 ## Conclusión de general 
