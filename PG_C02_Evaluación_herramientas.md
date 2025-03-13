@@ -9,8 +9,8 @@
 | **EXP**                    |        |          | [True](https://docs.codeclimate.com/docs/exporting-data) | |
 | **IND**                    |        |          | [5](https://docs.codeclimate.com/docs/understanding-your-repositorys-health) |  |
 | **TDEB**                   |        |          | [True](https://docs.codeclimate.com/docs/technical-debt) |  |
-| **REV**                    |        |          | [True](https://docs.codeclimate.com/docs/marking-issues-as-wont-fix-or-invalid) |  |
-| **LIC**                    |        |          | [MIT](https://github.com/codeclimate/codeclimate/blob/master/LICENSE) | |
+| **GRM**                    |        |          | [True](https://docs.codeclimate.com/docs/marking-issues-as-wont-fix-or-invalid) |  |
+| **LTI**                    |        |          | [MIT](https://github.com/codeclimate/codeclimate/blob/master/LICENSE) | |
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
 
