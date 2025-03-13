@@ -10,7 +10,7 @@
 | **IND**                    | [4](https://docs.codacy.com/repositories/repository-dashboard/)  |    [1](https://hub.codebeat.co/docs/gpa-explained)      | [2](https://docs.codeclimate.com/docs/building-a-code-climate-engine) |  |
 | **TDEB**                   | [True](https://blog.codacy.com/technical-debt)  |   [False](https://hub.codebeat.co/docs)       | [True](https://docs.codeclimate.com/docs/technical-debt) |  |
 | **GRM**                    | [True](https://docs.codacy.com/repositories/issues/#ignoring-and-managing-issues)  | [True](https://hub.codebeat.co/docs/muting-issues-from-the-ui)         | [True](https://docs.codeclimate.com/docs/marking-issues-as-wont-fix-or-invalid) |  |
-| **LTI**                    | [Apache](https://github.com/codacy/docs/blob/master/LICENSE) | [Creative Commons Attribution 3.0 License](https://codebeat.co/terms-of-service#:~:text=This%20document%20is,of%20the%20work.)         | [MIT](https://github.com/codeclimate/codeclimate/blob/master/LICENSE) | |
+| **LTI**                    | [Apache](https://github.com/codacy/docs/blob/master/LICENSE) | [Creative Commons Attribution 3.0 License](https://codebeat.co/terms-of-service#:~:text=This%20document%20is,of%20the%20work.)         | [MIT](https://github.com/codeclimate/codeclimate/blob/master/LICENSE) | [LGPLv3 license](https://www.sonarsource.com/license/) |
 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
