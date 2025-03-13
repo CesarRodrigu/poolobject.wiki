@@ -1,3 +1,10 @@
+**Video Code Climate** : [ENLACE](https://universidaddeburgos-my.sharepoint.com/:v:/g/personal/btx1002_alu_ubu_es/EeOKhiszDepGot1IAVnknd8BImjpntuMrIRAxwBIUTetCw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fSPhNC)
+
+
+
+
+
+
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
 | **LEN**                    | [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/) | [9](https://hub.codebeat.co/docs/language-supported) | [11](https://docs.codeclimate.com/docs/supported-languages-for-maintainability) | [36](https://docs.sonarsource.com/sonarqube-server/10.8/analyzing-source-code/languages/overview/) |
@@ -14,5 +21,7 @@
 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
+
+
 
 
