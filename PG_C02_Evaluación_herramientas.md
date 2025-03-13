@@ -7,7 +7,7 @@
 | **NCHAR**                  |        |          | [6](https://docs.codeclimate.com/docs/maintainability) |  |
 | **RIH**                    | [True](https://docs.codacy.com/repositories-configure/codacy-configuration-file/) | [True](https://hub.codebeat.co/docs/metrics-customization) | [True](https://docs.codeclimate.com/docs/configuring-your-analysis) | |
 | **EXP**                    | [1](https://docs.codacy.com/codacy-api/examples/obtaining-current-issues-in-repositories/)       |   [0](https://hub.codebeat.co/docs/test-coverage-reports) | [1](https://docs.codeclimate.com/docs/exporting-data) | |
-| **IND**                    | [4](https://docs.codacy.com/repositories/repository-dashboard/)  |          | [5](https://docs.codeclimate.com/docs/understanding-your-repositorys-health) |  |
+| **IND**                    | [4](https://docs.codacy.com/repositories/repository-dashboard/)  |    [1](https://hub.codebeat.co/docs/gpa-explained)      | [5](https://docs.codeclimate.com/docs/understanding-your-repositorys-health) |  |
 | **TDEB**                   | [True](https://blog.codacy.com/technical-debt)  |          | [True](https://docs.codeclimate.com/docs/technical-debt) |  |
 | **GRM**                    | [True](https://docs.codacy.com/repositories/issues/#ignoring-and-managing-issues)  |          | [True](https://docs.codeclimate.com/docs/marking-issues-as-wont-fix-or-invalid) |  |
 | **LTI**                    | [Apache](https://github.com/codacy/docs/blob/master/LICENSE) |          | [MIT](https://github.com/codeclimate/codeclimate/blob/master/LICENSE) | |
