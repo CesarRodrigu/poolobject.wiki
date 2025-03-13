@@ -8,7 +8,7 @@ Es una herramienta especialmente para proyectos pequeños (que se realicen en al
 
 ## Conclusiones Codacy
 
-
+Codacy es una herramienta de medición de calidad muy fácil de configurar y de ejecutar sobre un proyecto. Es muy completa respecto a los lenguajes de programación soportados y cuenta con varios indicadores gráficos para visualizar rápidamente la calidad del código. Por el contrario, no es tan buena respecto a la cantidad de métricas de código que permite calcular ya que se echan en falta algunas. En general, es una herramienta versátil que sirve de gran ayuda a la hora de evaluar la calidad del código de un proyecto.
 
 ## Conclusiones Code Climate
 
