@@ -36,7 +36,7 @@
 |----------------------|--------------------------------------------------------------------------------------------------------|
 | Propósito            | ¿Cuántas métricas de código calcula?                                                                   |
 | Método de aplicación | Contar el número de métricas de código calculadas.                                                     |
-| Medición fórmula     | **X = NUM_METR**<br>**NUM_METR*= Número de métricas de código.                                         |
+| Medición fórmula     | **X = NUM_METR**<br>**NUM_METR**= Número de métricas de código.                                         |
 | Interpretación       | 0 <= X <br>Mayor cantidad implica mayor número de métricas de código calculadas. 			|
 | Tipo escala          | Absoluta                                                                                               |
 | Tipo medida          | NUM_METR = Count                                                                                       |
