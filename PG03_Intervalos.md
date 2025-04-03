@@ -22,13 +22,12 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 **Lorenz y Kidd** Tamaño por clases
 
-| Nombre apellidos      |    NA     |    NM     |    NOS    |
-|-----------------------|-----------|-----------|-----------|
-|                       |           |           |           |
-| Christian Núñez Duque |    0-0    |    1-8    |    2-22   |
-|                       |           |           |           |
-|                       |           |           |           |
-
+| Nombre apellidos         | NA  | NM  | NOS  |
+|--------------------------|-----|-----|------|
+| César Rodríguez Villagrá | 0-0 | 1-8 | 1-16 |
+| Christian Núñez Duque    | 0-0 | 1-8 | 2-22 |
+|                          |     |     |      |
+|                          |     |     |      |
 
 
 ### Métricas de métodos
