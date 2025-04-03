@@ -8,5 +8,5 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Christian Núñez Duque      | Quarkus: Framework de Java diseñado para entornos nativos en la nube enfocado en aplicaciones                                                      | 122037       |
 | Alumno1/Grupo1             | Componente 13                                                  |              |
 | Alumno1/Grupo1             | Componente 14                                                  |              |
-|----------------------------|----------------------------------------------------------------|--------------|
+|---------------|--------------------------------------------------|-------|
 |                            | Suma total de TLOC                                             |              |
