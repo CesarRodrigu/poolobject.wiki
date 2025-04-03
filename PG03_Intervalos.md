@@ -2,12 +2,12 @@ En este apartado se presentan un resumen de los intervalos propuestos por los es
 En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de medición con SourceMeter y este otro [vídeo](https://youtu.be/8Sxzlf5Z5ng) te enseña a calcular los valores umbrales de medidas utilizando el cuartil primero y tercero.
 
 ### Métricas de paquetes
-| Nombre apellidos      |    NA    |   NCL    |   NM    |   TLLOC      |
-|------------------|----------|----------|---------|-----------|
-|                       |          |          |         |              |
-| Christian Núñez Duque |  0-0     |  1-9     | 2-52,75 | 46,25-955-25 |
-|                       |          |          |         |              |
-|                       |          |          |         |              |
+| Nombre apellidos         | NA  | NCL     | NM       | TLLOC        |
+|--------------------------|-----|---------|----------|--------------|
+| César Rodríguez Villagrá | 0-0 | 1-16,75 | 1-102,75 | 39,5-1342,75 |
+| Christian Núñez Duque    | 0-0 | 1-9     | 2-52,75  | 46,25-955,25 |
+|                          |     |         |          |              |
+|                          |     |         |          |              |
 
 ### Métricas de clases
 **Chidamber y Kemerer**
