@@ -12,13 +12,12 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 ### Métricas de clases
 **Chidamber y Kemerer**
 
-| Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
-|------------------|---------|---------|---------|---------|---------|---------|----------|
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
-
+| Nombre apellidos         | WMC | RFC | CBO | CBOI | LCOM5 | DIT | NOC | TLLOC | NPM | NLM | NLPM | NPA | NLA | NLPA |
+|--------------------------|-----|-----|-----|------|-------|-----|-----|-------|-----|-----|------|-----|-----|------|
+| César Rodríguez Villagrá | 1-7 | 1-8 | 1-3 |      | 0-1   | 1-1 | 0-0 | 8-45  |     |     |      |     |     |      |
+|                          |     |     |     |      |       |     |     |       |     |     |      |     |     |      |
+|                          |     |     |     |      |       |     |     |       |     |     |      |     |     |      |
+|                          |     |     |     |      |       |     |     |       |     |     |      |     |     |      |
         
 
 **Lorenz y Kidd** Tamaño por clases
