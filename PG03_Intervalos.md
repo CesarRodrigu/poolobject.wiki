@@ -32,13 +32,12 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 ### Métricas de métodos
 
-| Nombre apellidos      |   McCC   | TLLOC   |
-|------------------|----------|----------|
-|                       |          |         |
-| Christian Núñez Duque |    1-2   |   3-8   |
-|                       |          |         |
-|                       |          |         |
-
+| Nombre apellidos         | TLOC  | McCC | TLLOC |
+|--------------------------|-------|------|-------|
+| César Rodríguez Villagrá | 85284 | 1-1  | 3-8   |
+| Christian Núñez Duque    | 84250 | 1-2  | 3-8   |
+|                          |       |      |       |
+|                          |       |      |       |
 
 
 
