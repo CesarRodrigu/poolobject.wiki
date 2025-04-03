@@ -2,11 +2,11 @@ En este apartado se recogen la temática de los componentes/aplicaciones softwar
 
 La tabla se tiene que rellenar con los datos concretos de los resultados de cada estudiante o grupo de estudiantes
 
-| Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
-|------------------|------------------------------------------------------|--------------|
-| César Rodríguez Villagrá   | Componente 11                                        |              |
-| Alumno1/Grupo1   | Componente 12                                        |              |
-| Alumno1/Grupo1   | Componente 13                                        |              |
-| Alumno1/Grupo1   | Componente 14                                        |              |
-|------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
+| Nombre apellidos           | Descripción del componente/aplicación                          | TLOC totales |
+|----------------------------|----------------------------------------------------------------|--------------|
+| César Rodríguez Villagrá   | Componente 11                                                  |              |
+| Christian Núñez Duque      | Quarkus                                                        | 122037       |
+| Alumno1/Grupo1             | Componente 13                                                  |              |
+| Alumno1/Grupo1             | Componente 14                                                  |              |
+|----------------------------|----------------------------------------------------------------|--------------|
+|                            | Suma total de TLOC                                             |              |
