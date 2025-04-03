@@ -23,12 +23,12 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 **Lorenz y Kidd** Tamaño por clases
 
-| Nombre apellidos |    NA     |    NM     |    NOS    |    TLLOC   |
-|------------------|-----------|-----------|-----------|------------|
-|                  |           |           |           |            |
-|                  |           |           |           |            |
-|                  |           |           |           |            |
-|                  |           |           |           |            |
+| Nombre apellidos |    NA     |    NM     |    NOS    |
+|------------------|-----------|-----------|-----------|
+|                  |           |           |           |
+|                  |           |           |           |
+|                  |           |           |           |
+|                  |           |           |           |
 
 
 
