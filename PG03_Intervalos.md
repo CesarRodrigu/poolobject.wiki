@@ -15,19 +15,19 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos         | WMC | RFC | CBO | CBOI | LCOM5 | DIT | NOC | TLLOC | NPM | NLM | NLPM | NPA | NLA | NLPA |
 |--------------------------|-----|-----|-----|------|-------|-----|-----|-------|-----|-----|------|-----|-----|------|
 | César Rodríguez Villagrá | 1-7 | 1-8 | 1-3 |      | 0-1   | 1-1 | 0-0 | 8-45  |     |     |      |     |     |      |
-|                          |     |     |     |      |       |     |     |       |     |     |      |     |     |      |
+| Christian Núñez Duque    | 1-10| 2-8 | 1-3 | 0-0  | 1-1   | 0-1 | 0-0 | 9-58  | 1-4 | 1-5 | 1-3  | 0-0 | 0-0 | 0-0  |
 |                          |     |     |     |      |       |     |     |       |     |     |      |     |     |      |
 |                          |     |     |     |      |       |     |     |       |     |     |      |     |     |      |
         
 
 **Lorenz y Kidd** Tamaño por clases
 
-| Nombre apellidos |    NA     |    NM     |    NOS    |
-|------------------|-----------|-----------|-----------|
-|                  |           |           |           |
-|                  |           |           |           |
-|                  |           |           |           |
-|                  |           |           |           |
+| Nombre apellidos      |    NA     |    NM     |    NOS    |
+|-----------------------|-----------|-----------|-----------|
+|                       |           |           |           |
+| Christian Núñez Duque |    0-0    |    1-8    |    2-22   |
+|                       |           |           |           |
+|                       |           |           |           |
 
 
 
