@@ -26,7 +26,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |--------------------------|-----|-----|------|
 | César Rodríguez Villagrá | 0-0 | 1-8 | 1-16 |
 | Christian Núñez Duque    | 0-0 | 1-8 | 2-22 |
-|                          |     |     |      |
+| Salomiia Luhova                         | 0-0    | 5-24    |  4-34    |
 |                          |     |     |      |
 
 
