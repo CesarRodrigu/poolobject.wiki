@@ -40,3 +40,6 @@ Sí, ya que si se introducen valores umbrales de las métricas muy ajustadas, o 
 Sí, es tan importante como las métricas de producto, ya que si el proceso no es el adecuado, puede llevar a errores en el producto final. 
 
 Por ejemplo la tasa de defactos, la velocidad de entrega, esfuerzo, la evolución de la covertura de pruebas.
+
+Link de la carpeta donde están los datos y el excel que calculan los cuartiles y la media y mediana de las metricas: 
+[https://universidaddeburgos-my.sharepoint.com/:f:/g/personal/crv1002_alu_ubu_es/EsbtP1yS-cdEsniLBTU3HHUBoFzUhm5j-br1i3wC0oLZjg?e=rOITEB](https://universidaddeburgos-my.sharepoint.com/:f:/g/personal/crv1002_alu_ubu_es/EsbtP1yS-cdEsniLBTU3HHUBoFzUhm5j-br1i3wC0oLZjg?e=rOITEB)
