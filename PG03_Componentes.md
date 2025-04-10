@@ -9,4 +9,4 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Beatrice Izabel Toth             | gwtproject: herramientas de desarrollo para crear aplicaciones web basadas en Google Web Toolkit (GWT).                                              |     853623      |
 | Salomiia Luhova             | Apache Struts es un framework de código abierto para desarrollar aplicaciones web en Java siguiendo el patrón MVC.                                                 |    66700          |
 |---------------|--------------------------------------------------|-------|
-|                            | Suma total de TLOC                                             |              |
+|                            | Suma total de TLOC                                             |  1193891       |
