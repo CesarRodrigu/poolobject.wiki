@@ -6,8 +6,8 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |--------------------------|---------|-----|---------|----------|--------------|
 | César Rodríguez Villagrá | 1064897 | 0-0 | 1-16,75 | 1-102,75 | 39,5-1342,75 |
 | Christian Núñez Duque    | 646003  | 0-0 | 1-9     | 2-52,75  | 46,25-955,25 |
-| Salomiia Luhova          | 66700   | 0-0 | 2-14    | 15,5-125 |  187-2174           |
-|                          |         |     |         |          |              |
+| Salomiia Luhova          | 66700   | 0-0 | 2-14    | 15,5-125 |  187-2174    |
+| Beatrice Izabel Toth     | 6797732        | 0-0    |  1-18      |    1-148      |      55- 1450       |
 
 ### Métricas de clases
 **Chidamber y Kemerer**
@@ -16,8 +16,8 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |--------------------------|--------|------|-----|-----|------|-------|-----|-----|-------|-----|-----|------|-----|-----|------|
 | César Rodríguez Villagrá | 151531 | 1-7  | 1-8 | 1-3 | 0-0  | 0-1   | 1-1 | 0-0 | 8-45  | 1-4 | 1-5 | 1-3  | 0-0 | 0-0 | 0-0  |
 | Christian Núñez Duque    | 122037 | 1-10 | 2-8 | 1-3 | 0-0  | 1-1   | 0-1 | 0-0 | 9-58  | 1-4 | 1-5 | 1-3  | 0-0 | 0-0 | 0-0  |
-| Salomiia Luhova          | 66700  | 3-18 |  4-17   |  2-6   |  0-0  |1-1   | 0-0  | 16-78    | 3-17      | 2-9    | 2-7    | 0-0     | 0-0    |     |      |
-|                          |        |      |     |     |      |       |     |     |       |     |     |      |     |     |      |
+| Salomiia Luhova          | 66700  | 3-18 |  4-17   |  2-6   |  0-0  |1-1   | 0-0  | 16-78    | 3-17      | 2-9    | 2-7    | 0-0     | 0-0    |     |      
+|                          | 853623       | 2-16     | 2-8    | 1-3    |   0-0   |  1-1     |  0-0   | 7-67     |  1-4     | 1-5    | 1-5    |  1-3    | 0-0    | 0-0    | 0-0     |
         
 
 **Lorenz y Kidd** Tamaño por clases
@@ -27,7 +27,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | César Rodríguez Villagrá | 0-0 | 1-8 | 1-16 |
 | Christian Núñez Duque    | 0-0 | 1-8 | 2-22 |
 | Salomiia Luhova                         | 0-0    | 5-24    |  4-34    |
-|                          |     |     |      |
+| Beatrice Izabel          | 0-0 | 1-8 | 1-24 |
 
 
 ### Métricas de métodos
@@ -36,8 +36,8 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |--------------------------|-------|------|-------|
 | César Rodríguez Villagrá | 85284 | 1-1  | 3-8   |
 | Christian Núñez Duque    | 84250 | 1-2  | 3-8   |
-| Beatrice Izabel          | 0-0 | 1-8 | 1-24 |
-|                          | 43761      | 1-1     |  3-6     |
+| Beatrice Izabel          | 0-0 | 1-8 | 3-8 |
+
 
 
 
