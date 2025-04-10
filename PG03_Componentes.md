@@ -4,7 +4,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos           | Descripción del componente/aplicación                          | TLOC totales |
 |----------------------------|----------------------------------------------------------------|--------------|
-| César Rodríguez Villagrá   | Componente 11                                                  |              |
+| César Rodríguez Villagrá   | Spring Boot es un framework de Java diseñado para simplificar el desarrollo de aplicaciones web en Java. |    151531          |
 | Christian Núñez Duque      | Quarkus: Framework de Java diseñado para entornos nativos en la nube enfocado en aplicaciones                                                      | 122037       |
 | Alumno1/Grupo1             | Componente 13                                                  |              |
 | Alumno1/Grupo1             | Componente 14                                                  |              |
