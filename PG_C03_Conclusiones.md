@@ -16,5 +16,6 @@ Analizar los datos en común
 Sí, ya que si los valores estadísticos calculados del proyecto difieren de los umbrales de referencia para ese proyecto, se puede detectar automáticamente las métricas que no están dentro de los valores esperados. Teniendo una evaluación parcial del proyecto, donde si todas las medidas están dentro de los valores esperados, se puede considerar que el proyecto tiene una calidad aceptable, y en caso contrario habría que analizar porqué dan valores anómalos, y en caso de que no tenga una justificación corregir el código relacionado.
 
 **¿Los valores de las métricas pueden depender de los tipos de software?**
+Sí, ya que dependiendo del tipo de software, el número de líneas de código puede variar, así como la complejidad del mismo, y la estructura interna entre otras cosas. Por lo que en cada proyecto hay que analizar los valores umbrales de cada métrica, aunque puede haber proyectos de referencia que nos ayuden a establecer esos valores más fácilemente.
 
 **¿El proceso puede influir en la calidad del producto? ¿Crees que sería interesante añadir al estudio métricas de proceso? ¿Cuáles?**
