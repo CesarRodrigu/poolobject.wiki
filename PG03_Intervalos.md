@@ -6,7 +6,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |--------------------------|---------|-----|---------|----------|--------------|
 | César Rodríguez Villagrá | 1064897 | 0-0 | 1-16,75 | 1-102,75 | 39,5-1342,75 |
 | Christian Núñez Duque    | 646003  | 0-0 | 1-9     | 2-52,75  | 46,25-955,25 |
-|                          |         |     |         |          |              |
+| Salomiia Luhova          | 66700   | 0-0 | 2-14    | 15,5-125 |  187-2174           |
 |                          |         |     |         |          |              |
 
 ### Métricas de clases
