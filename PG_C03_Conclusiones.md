@@ -19,3 +19,8 @@ Sí, ya que si los valores estadísticos calculados del proyecto difieren de los
 Sí, ya que dependiendo del tipo de software, el número de líneas de código puede variar, así como la complejidad del mismo, y la estructura interna entre otras cosas. Por lo que en cada proyecto hay que analizar los valores umbrales de cada métrica, aunque puede haber proyectos de referencia que nos ayuden a establecer esos valores más fácilemente.
 
 **¿El proceso puede influir en la calidad del producto? ¿Crees que sería interesante añadir al estudio métricas de proceso? ¿Cuáles?**
+Sí, ya que si se introducen valores umbrales de las métricas muy ajustadas, o demasiado poco ajustadas, aumentaría mucho el tiempo del proceso de revisión de calidad, que podría llevar a retrasos o una calidad peor.
+
+Sí, es tan importante como las métricas de producto, ya que si el proceso no es el adecuado, puede llevar a errores en el producto final. 
+
+Por ejemplo la tasa de defactos, la velocidad de entrega, esfuerzo, la evolución de la covertura de pruebas.
