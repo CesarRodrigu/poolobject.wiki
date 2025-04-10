@@ -17,7 +17,7 @@
 * El NCL (Number of Classes) es el número de clases que hay en un paquete sin incluir las de los subpaquetes. Los cuartiles van desde 1 a 9 y a pesar de no haber un valor umbral no son valores excesivamente grandes. 
 * El NM (Number of Methods) es el número de métodos del paquete en este caso. Como es lógico, es considerablemente mayor que el de las clases. En este caso no convergen tanto como en la métrica de las clases debido a que son más grandes.
 
-
+* Para los métodos tenemos valores para McCC (McCabe’s Cyclomatic Complexity) similares que convergen en 1. El valor umbral es de 10 por lo que vemos que los métodos no son muy complejos. Ya que no tiene sentido que las complejidades sean de 1 porque serían métodos muy simples, examinamos los resultados y vemos que hay métodos con complejidades con valores mayores. Simplemente hay muchas clases con baja complejidad.
 
 ## Conclusión de general convergencia
 
