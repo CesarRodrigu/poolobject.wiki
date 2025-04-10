@@ -14,6 +14,10 @@
 * El NM (Number of Methods) es el número de métodos de la clase. En este caso en un proyecto encontramos un cuartil tercero con valor 68 en el proyecto con menos líneas de código que pasa el valor umbral de 60. Esto nos indica que tiene clases con demasiados métodos y puede hacer un mantenimiento complicado.
 * El NOS (Number of Statements) es el número de sentencias de la clase. Los valores de los cuartiles son 2 y 22 en los casos más extremos que no representan muchas sentencias. El valor umbral es 900.
 
+* El NCL (Number of Classes) es el número de clases que hay en un paquete sin incluir las de los subpaquetes. Los cuartiles van desde 1 a 9 y a pesar de no haber un valor umbral no son valores excesivamente grandes. 
+* El NM (Number of Methods) es el número de métodos del paquete en este caso. Como es lógico, es considerablemente mayor que el de las clases. En este caso no convergen tanto como en la métrica de las clases debido a que son más grandes.
+
+
 
 ## Conclusión de general convergencia
 
