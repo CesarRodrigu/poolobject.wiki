@@ -26,6 +26,7 @@ Analizar los datos en común
 
 
 **¿Convergen los estadísticos Q1 y Q3 en los diferentes proyectos seleccionados? ¿Ocurre lo mismo con la media aritmética y la mediana?**
+Los estadísticos Q1 y Q3 sí convergen en la mayoría de casos, siendo el umbral valores muy parecidos al de todos los proyectos. Un ejemplo de caso excepcional es el NPM que encontramos un valor de 61 donde el valor umbral es de 45.
 
 
 **¿Es posible la evaluación automatizada de un proyecto a través de valores estadísticos de sus métricas?**
