@@ -37,7 +37,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | César Rodríguez Villagrá | 85284 | 1-1  | 3-8   |
 | Christian Núñez Duque    | 84250 | 1-2  | 3-8   |
 | Beatrice Izabel          | 0-0 | 1-8 | 1-24 |
-|                          |       |      |       |
+|                          | 43761      | 1-1     |  3-6     |
 
 
 
