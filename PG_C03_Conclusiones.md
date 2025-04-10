@@ -11,7 +11,9 @@ Analizar los datos en común
 
 **¿Convergen los estadísticos Q1 y Q3 en los diferentes proyectos seleccionados? ¿Ocurre lo mismo con la media aritmética y la mediana?**
 
+
 **¿Es posible la evaluación automatizada de un proyecto a través de valores estadísticos de sus métricas?**
+Sí, ya que si los valores estadísticos calculados del proyecto difieren de los umbrales de referencia para ese proyecto, se puede detectar automáticamente las métricas que no están dentro de los valores esperados. Teniendo una evaluación parcial del proyecto, donde si todas las medidas están dentro de los valores esperados, se puede considerar que el proyecto tiene una calidad aceptable, y en caso contrario habría que analizar porqué dan valores anómalos, y en caso de que no tenga una justificación corregir el código relacionado.
 
 **¿Los valores de las métricas pueden depender de los tipos de software?**
 
