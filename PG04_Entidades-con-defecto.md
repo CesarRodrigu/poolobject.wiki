@@ -75,10 +75,10 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-| Data Class | Clase     | src.com.chess.engine.classic.board.MoveTransition.java   |  [5-37](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/MoveTransition.java)      |  WMC, LCOM*  |   Incode                 |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Data Class | Clase     | MoveTransition.java   |  [5-37](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/MoveTransition.java)      |  WMC, LCOM*  |   Incode                 |
+| Data Clumps| Clase     | Move.java  | [364-374](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)         | APPM, LCOM*                       |  Incode                   |
+| Data Clumps| Clase     | Move.java  | [427-435](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)         | APPM, LCOM*                        | Incode                   |
+| Data Clumps| Clase     | Move.java  | [459-467](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)         | APPM, LCOM*                        | Incode                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
