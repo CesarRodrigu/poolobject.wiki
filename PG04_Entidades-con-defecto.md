@@ -64,7 +64,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 |Law of Demeter Violation| Clase| Table.java |  414 | N/A|PMD Rule: LawOfDemeter|
-|            |           |             |          |                         |                    |
+|High Cyclomatic Complexity| Metodo| Table.assignTileColor() | 776 | Cyclomatic Complexity > 10 | PMD Rule: CyclomaticComplexity |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -99,7 +99,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|Too Many Methods| Clase | MoveUtils.java|  5-777 |NOC>20|PMD Rule: TooManyMethods|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -111,8 +111,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|Avoid Instantiating Objects in Loops |Metodo |Table.updateBoard() |450-470 | N/A | PMD Rule: AvoidInstantiatingObjectsInLoops|
+| Catching Generic Exception | Metodo |Move.play() |500-520| N/A | PMD Rule: AvoidCatchingGenericException|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -123,7 +123,16 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|Missing SerialVersionUID|  Clase| BoardUtils.java | 5-100| N/A|<html>
+<body>
+<!--StartFragment-->
+PMD Rule: MissingSerialVersionUID
+--
+
+
+<!--EndFragment-->
+</body>
+</html>|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
