@@ -12,8 +12,8 @@ C6: Otras consultas aplicadas para la detección.
 ### Paquetes con defectos
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|Paquete con alta complejidad| Subsistema| com.chess.engine.bitboards| - |#Violaciones>250| SourceMeter    |
+|Paquete con mezcla de responsabilidades| Subsistema|com.chess.engine.classic.board| -|#Violaciones>200| SourceMeter  |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
