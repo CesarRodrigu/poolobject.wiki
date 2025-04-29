@@ -2,8 +2,7 @@
 
 Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  
 
-###  ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de
-detección puede identificar falsos positivos en las entidades de código?
+###  ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de detección puede identificar falsos positivos en las entidades de código?
 
 No siempre. Aunque las reglas automáticas están diseñadas para aplicar criterios consistentes, sí pueden generar falsos positivos. Por ejemplo, la regla ConstructorCallsOverridableMethod puede marcar como defecto situaciones intencionadas y controladas por el programador. Del mismo modo, LawOfDemeter señala muchas “cadenas de mensajes” que no siempre implican un mal diseño si están justificadas por el contexto.
 
@@ -25,20 +24,20 @@ Law of Demeter y defectos de responsabilidad (como clases con demasiados método
 ### Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
 Fortalezas:
-
-Ofrece una visión estructural clara del sistema.
-
-Útil para detectar defectos de diseño orientado a objetos como Data Class, Feature Envy, o God Class.
-
-Relaciona métricas con patrones conocidos de "code smells" según Martin Fowler.
+ - Ofrece una visión estructural clara del sistema.   
+ - Útil para detectar defectos de diseño orientado a objetos como Data  
+   Class, Feature Envy, o God Class.
+ - Relaciona métricas con patrones conocidos de "code smells" según
+   Martin Fowler.
 
 Debilidades:
 
-Requiere interpretación: no todos los defectos reportados son realmente problemas.
-
-La interfaz no siempre es intuitiva.
-
-Puede tener problemas para procesar grandes bases de código sin ajustes previos
+ - Requiere interpretación: no todos los defectos reportados son   
+   realmente problemas.    
+ - La interfaz no siempre es intuitiva.
+ - Puede tener problemas para procesar grandes bases de código sin      
+   ajustes previos.
+ - No muestra las métricas en las que se ha basado para detectar el defecto.
 
 ### Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
