@@ -1,6 +1,6 @@
 ## Conclusiones aplicaciones de identificación de defectos del grupo
 
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  
+En esta práctica se ha utilizado la herramienta PMD y la herramienta InCode para detectar defectos de código en un proyecto de Java. Ambas herramientas tienen sus fortalezas y debilidades, y aunque pueden ayudar a identificar defectos, no son infalibles, requiriendo siempre una última revisión manual.
 
 ###  ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de detección puede identificar falsos positivos en las entidades de código?
 
