@@ -1,19 +1,19 @@
-## Conclusiones aplicaciones de identificación de defectos del grupo 1
+## Conclusiones aplicaciones de identificación de defectos del grupo
 
 Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  
 
-## Conclusiones aplicaciones de identificación de defectos del grupo 2
+###  ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de
+detección puede identificar falsos positivos en las entidades de código?
 
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  
+### ¿Ayudan las métricas a localizar defectos de código?
 
-## Conclusiones aplicaciones de identificación de defectos del grupo 3
+### ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo de los obtenidos después de realizar la práctica.
 
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos. 
+### Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad
+relaciona con la detección de defectos de código?
 
-## Conclusiones aplicaciones de identificación de defectos del grupo 4
-
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  
-
+### Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona
+con la detección de defectos de código
 
 
 
