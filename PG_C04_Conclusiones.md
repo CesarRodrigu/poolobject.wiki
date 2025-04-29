@@ -5,12 +5,40 @@ Analizar la experiencia de identificación de defectos mediante herammientas y l
 ###  ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de
 detección puede identificar falsos positivos en las entidades de código?
 
+No siempre. Aunque las reglas automáticas están diseñadas para aplicar criterios consistentes, sí pueden generar falsos positivos. Por ejemplo, la regla ConstructorCallsOverridableMethod puede marcar como defecto situaciones intencionadas y controladas por el programador. Del mismo modo, LawOfDemeter señala muchas “cadenas de mensajes” que no siempre implican un mal diseño si están justificadas por el contexto.
+
+Por lo tanto, las herramientas ayudan a identificar candidatos a defectos, pero la interpretación final debe pasar por un análisis experto.
+
 ### ¿Ayudan las métricas a localizar defectos de código?
 Sí, hay varios defectos de código que se pueden localizar fácilmente con métricas de código. Por ejemplo, según M. Fowler los defectos de código que se pueden localizar fácilmente son Long Method y Long Parameter List, que se detectan con las métricas NLOC y VG y NP respectivamente.
 
 ### ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo de los obtenidos después de realizar la práctica.
 
+No. Algunos defectos requieren análisis semántico o contextual que las métricas no pueden proporcionar.
+
+Ejemplos:
+
+Duplicated Code: puede no reflejarse directamente en métricas, pero fue evidente al comparar clases como Rook, Bishop y Queen.
+Catch de excepciones genéricas (catch (Exception e)) o el uso de System.exit() no dependen de métricas, sino de reglas de buenas prácticas.
+Law of Demeter y defectos de responsabilidad (como clases con demasiados métodos) también requieren interpretación más allá del número.
+
 ### Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
+
+Fortalezas:
+
+Ofrece una visión estructural clara del sistema.
+
+Útil para detectar defectos de diseño orientado a objetos como Data Class, Feature Envy, o God Class.
+
+Relaciona métricas con patrones conocidos de "code smells" según Martin Fowler.
+
+Debilidades:
+
+Requiere interpretación: no todos los defectos reportados son realmente problemas.
+
+La interfaz no siempre es intuitiva.
+
+Puede tener problemas para procesar grandes bases de código sin ajustes previos
 
 ### Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
