@@ -41,7 +41,11 @@ Debilidades:
 
 ### Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
+Fortalezas:
+PMD permite detectar automáticamente muchos code smells comunes como métodos largos, clases con demasiadas responsabilidades o nombres mal definidos. Es rápida, fácil de integrar en IDEs como Eclipse y proporciona reglas claras y configurables.
 
+Debilidades:
+No detecta defectos más complejos relacionados con el diseño arquitectónico o semántico. Puede generar falsos positivos y no siempre capta el contexto del código, especialmente en casos de design smells avanzados.
 
 ## Conclusión de general convergencia
 
