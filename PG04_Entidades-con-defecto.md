@@ -48,13 +48,13 @@ C6: Otras consultas aplicadas para la detección.
 
 **Defectos dentro de clases -  Duplicación**
 
-|     C1          |     C2    |     C3      |    C4    |          C5             |     C6             |
-|-----------------|-----------|-------------|----------|-------------------------|--------------------|
-| Duplicated Code | Clase     | Bishop.java | [40-83](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/pieces/Bishop.java) | VG, LC   | PMD                   |
-| Duplicated Code | Clase     | Queen.java  | [39-82](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/pieces/Queen.java)    | VG, LC  | PMD                  |
-| Duplicated Code | Clase     | Rook.java   | [37-80](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/pieces/Rook.java)    | VG, LC   | PMD                  |
-|                 |           |             |          |                         |                    |
-|                 |           |             |          |                         |                    |
+| C1                   | C2    | C3            | C4                                                                                                                | C5                           | C6              |
+|----------------------|-------|---------------|-------------------------------------------------------------------------------------------------------------------|------------------------------|-----------------|
+| Duplicated Code      | Clase | Bishop.java   | [40-83](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/pieces/Bishop.java)  | VG, LC                       | PMD             |
+| Duplicated Code      | Clase | Queen.java    | [39-82](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/pieces/Queen.java)   | VG, LC                       | PMD             |
+| Duplicated Code      | Clase | Rook.java     | [37-80](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/pieces/Rook.java)    | VG, LC                       | PMD             |
+| Internal Duplication | Clase | BitBoard.java | [1075-1169](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java) | No proporcionados por InCode | Revisión manual |
+|                      |       |               |                                                                                                                   |                              |                 |                     |                    |
 
 
 
