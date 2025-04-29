@@ -50,7 +50,6 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|Law of Demeter Violation| Clase| Table.java |  414 | N/A|PMD Rule: LawOfDemeter|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -63,7 +62,6 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|Law of Demeter Violation| Clase| Table.java |  414 | N/A|PMD Rule: LawOfDemeter|
 |High Cyclomatic Complexity| Metodo| Table.assignTileColor() | 776 | Cyclomatic Complexity > 10 | PMD Rule: CyclomaticComplexity |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -75,10 +73,10 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-| Data Class | Clase     | MoveTransition.java   |  [5-37](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/MoveTransition.java)      |  WMC, LCOM*  |   Incode                 |
-| Data Clumps| Clase     | Move.java  | [364-374](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)         | APPM, LCOM*                       |  Incode                   |
-| Data Clumps| Clase     | Move.java  | [427-435](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)         | APPM, LCOM*                        | Incode                   |
-| Data Clumps| Clase     | Move.java  | [459-467](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)         | APPM, LCOM*                        | Incode                   |
+| Data Class | Clase     | MoveTransition.java   |  [5-37](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/MoveTransition.java)      |  WMC, LCOM, NOA  |   Incode                 |
+| Data Clumps| Clase     | Move.java  | [364-374](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)         | NP                       |  Incode                   |
+| Data Clumps| Clase     | Move.java  | [427-435](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)         | NP                        | Incode                   |
+| Data Clumps| Clase     | Move.java  | [459-467](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)         | NP                        | Incode                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
@@ -100,8 +98,8 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 |Too Many Methods| Clase | MoveUtils.java|  5-777 |NOC>20|PMD Rule: TooManyMethods|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|Message Chains| Clase| Table.java |  414 | N/A|PMD Rule: LawOfDemeter|
+|Law of Demeter Violation| Clase| Table.java |  414 | N/A|PMD Rule: LawOfDemeter|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
