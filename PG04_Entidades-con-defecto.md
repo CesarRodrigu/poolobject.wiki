@@ -141,11 +141,11 @@ PMD Rule: MissingSerialVersionUID
 
 ### Métodos con defectos
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|System Println Usage| Metodo | Table.printDebugInfo() |  150-165 | N/A |PMD Rule: SystemPrintln |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| C1                   | C2     | C3                                  | C4      | C5  | C6                      |
+|----------------------|--------|-------------------------------------|---------|-----|-------------------------|
+| System Println Usage | Método | Table.printDebugInfo()              | 150-165 | N/A | PMD Rule: SystemPrintln |
+| Data Clumps          | Método | CastleMode.CastleMove               | [364-369](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java) | N/A | Revisión manual         |
+| Data Clumps          | Método | KingSideCastle.KingSideCastleMove   | [427-432](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java) | N/A | Revisión manual         |
+| Data Clumps          | Método | QueenSideCastle.QueenSideCastleMove | [459-464](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java) | N/A | Revisión manual         |
+|                      |        |                                     |         |     |                         |
+|                      |        |                                     |         |     |                         |
