@@ -27,7 +27,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | Missing Access Modifier| Clase |PlayerMove.java| 50- 80 |  N/A |PMD Rule: CommentDefaultAccessModifier |
-| Long Variable| Clase | BlackPlayer.java |28-68  |       N/A               |       PMD Rule: LongVariable             |
+| Long Variable| Clase | BlackPlayer.java |[28-68](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/BlackPlayer.java)  |       N/A               |       PMD Rule: LongVariable             |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -63,8 +63,8 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 |High Cyclomatic Complexity| Metodo| Table.assignTileColor() | 776 | Cyclomatic Complexity > 10 | PMD Rule: CyclomaticComplexity |
-|Collapsible If Statements | Clase |  BlackPlayer.java  | 30-65   | N/A       | PMD Rule: CollapsibleIfStatements                    |
-|Switch Statements  | Clase  |  ChessBitSet.java          | 47-53         |  N/A          | PMD Rule: AvoidLiteralsInIfCondition                   |
+|Collapsible If Statements | Clase |  BlackPlayer.java  | [30-65](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/BlackPlayer.java)   | N/A       | PMD Rule: CollapsibleIfStatements                    |
+|Switch Statements  | Clase  |  ChessBitSet.java          | [47-53](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/ChessBitSet.java)         |  N/A          | PMD Rule: AvoidLiteralsInIfCondition                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
@@ -100,8 +100,8 @@ C6: Otras consultas aplicadas para la detección.
 |Too Many Methods| Clase | MoveUtils.java|  5-777 |NOC>20|PMD Rule: TooManyMethods|
 |Message Chains| Clase| Table.java |  414 | N/A|PMD Rule: LawOfDemeter|
 |Message Chains| Clase| Table.java |  414 | N/A|PMD Rule: LawOfDemeter|
-|Feature Envy    | Clase    |   BlackPlayer.java  | 35-70|    N/A  | PMD Rule: FeatureEnvy (manual) |
-
+|Message Chains    | Clase    |   BlackPlayer.java  | [35-70](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/BlackPlayer.java)|    N/A  | PMD Rule: LawOfDemeter |
+|Message Chains| Clase| Alliance.java | [34-103]() | N/A|PMD Rule: LawOfDemeter|
 
 **Defectos entre clases- Adecuación al cambio**
 
@@ -119,17 +119,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|Missing SerialVersionUID|  Clase| BoardUtils.java | 5-100| N/A|<html>
-<body>
-<!--StartFragment-->
-PMD Rule: MissingSerialVersionUID
---
-
-
-<!--EndFragment-->
-</body>
-</html>|
-| Missing SerialVersionUID| Clase| ChessBitSet.java|1-5          |  N/A                       | PMD Rule: MissingSerialVersionUID                   |
+|Missing SerialVersionUID|  Clase| BoardUtils.java | 5-100| N/A|PMD Rule: MissingSerialVersionUID|
+| Missing SerialVersionUID| Clase| ChessBitSet.java|[1-5](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/ChessBitSet.java)          |  N/A   | PMD Rule: MissingSerialVersionUID                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
