@@ -49,4 +49,4 @@ No detecta defectos más complejos relacionados con el diseño arquitectónico o
 
 ## Conclusión de general convergencia
 
-Analizar los datos en común 
+Ambas herramientas permiten detectar defectos de código principalmente en proyectos Java, proporcionando dónde y porqué se considera un defecto, para que se pueda hacer una revisión manual y decidir si es un falso positivo o debe de ser corregido. Siendo herramientas necesarias de utilizar en el desarrollo software para mantener una cierta calidad.
