@@ -101,7 +101,7 @@ C6: Otras consultas aplicadas para la detección.
 |Message Chains| Clase| Table.java |  414 | N/A|PMD Rule: LawOfDemeter|
 |Message Chains| Clase| Table.java |  414 | N/A|PMD Rule: LawOfDemeter|
 |Message Chains    | Clase    |   BlackPlayer.java  | [35-70](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/BlackPlayer.java)|    N/A  | PMD Rule: LawOfDemeter |
-|Message Chains| Clase| Alliance.java | [34-103]() | N/A|PMD Rule: LawOfDemeter|
+|Message Chains| Clase| Alliance.java | [34-103](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/Alliance.java) | N/A|PMD Rule: LawOfDemeter|
 
 **Defectos entre clases- Adecuación al cambio**
 
