@@ -26,7 +26,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-| Missing Access Modifier| Clase |PlayerMove.java| 50- 80 |  N/A |PMD Rule: CommentDefaultAccessModifier |
+| Missing Access Modifier| Clase |PlayerMove.java| 50-80 |  N/A |PMD Rule: CommentDefaultAccessModifier |
 | Long Variable| Clase | BlackPlayer.java |[28-68](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/BlackPlayer.java)  |       N/A               |       PMD Rule: LongVariable             |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -37,7 +37,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|Constructor Calls Overridable Method  | Clase    |  Table.java  | 5-37     |N/A| PMD Rule: ConstructorCallsOverridableMethod |
+|Constructor Calls Overridable Method  | Clase    | Table.java  | [5-37](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/gui/Table.java)     |N/A| PMD Rule: ConstructorCallsOverridableMethod |
 |Constructor Calls Overridable Method  | Clase    | JComponent.java (uso indirecto) |   -   | N/A |PMD Rule: ConstructorCallsOverridableMethod|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -62,7 +62,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|High Cyclomatic Complexity| Metodo| Table.assignTileColor() | 776 | Cyclomatic Complexity > 10 | PMD Rule: CyclomaticComplexity |
+|High Cyclomatic Complexity| Metodo| Table.assignTileColor() | [776](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/gui/Table.java) | Cyclomatic Complexity > 10 | PMD Rule: CyclomaticComplexity |
 |Collapsible If Statements | Clase |  BlackPlayer.java  | [30-65](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/BlackPlayer.java)   | N/A       | PMD Rule: CollapsibleIfStatements                    |
 |Switch Statements  | Clase  |  ChessBitSet.java          | [47-53](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/ChessBitSet.java)         |  N/A          | PMD Rule: AvoidLiteralsInIfCondition                   |
 |            |           |             |          |                         |                    |
@@ -97,9 +97,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|Too Many Methods| Clase | MoveUtils.java|  5-777 |NOC>20|PMD Rule: TooManyMethods|
-|Message Chains| Clase| Table.java |  414 | N/A|PMD Rule: LawOfDemeter|
-|Message Chains| Clase| Table.java |  414 | N/A|PMD Rule: LawOfDemeter|
+|Too Many Methods| Clase | MoveUtils.java|  [5-777](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/MoveUtils.java) |NOC>20|PMD Rule: TooManyMethods|
+|Message Chains| Clase| Table.java |  [414](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/gui/Table.java) | N/A|PMD Rule: LawOfDemeter|
 |Message Chains    | Clase    |   BlackPlayer.java  | [35-70](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/BlackPlayer.java)|    N/A  | PMD Rule: LawOfDemeter |
 |Message Chains| Clase| Alliance.java | [34-103](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/Alliance.java) | N/A|PMD Rule: LawOfDemeter|
 
@@ -107,8 +106,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|Avoid Instantiating Objects in Loops |Metodo |Table.updateBoard() |450-470 | N/A | PMD Rule: AvoidInstantiatingObjectsInLoops|
-| Catching Generic Exception | Metodo |Move.play() |500-520| N/A | PMD Rule: AvoidCatchingGenericException|
+|Avoid Instantiating Objects in Loops |Metodo |Table.updateBoard() | [450-470](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/gui/Table.java) | N/A | PMD Rule: AvoidInstantiatingObjectsInLoops|
+| Catching Generic Exception | Metodo | Move.play() | [500-520](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java) | N/A | PMD Rule: AvoidCatchingGenericException|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -119,7 +118,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|Missing SerialVersionUID|  Clase| BoardUtils.java | 5-100| N/A|PMD Rule: MissingSerialVersionUID|
+|Missing SerialVersionUID|  Clase| BoardUtils.java | [5-100](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/BoardUtils.java) | N/A|PMD Rule: MissingSerialVersionUID|
 | Missing SerialVersionUID| Clase| ChessBitSet.java|[1-5](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/ChessBitSet.java)          |  N/A   | PMD Rule: MissingSerialVersionUID                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -132,7 +131,7 @@ C6: Otras consultas aplicadas para la detección.
 
 | C1                   | C2     | C3                                  | C4      | C5  | C6                      |
 |----------------------|--------|-------------------------------------|---------|-----|-------------------------|
-| System Println Usage | Método | Table.printDebugInfo()              | 150-165 | N/A | PMD Rule: SystemPrintln |
+| System Println Usage | Método | Table.printDebugInfo()              | [150-165](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/gui/Table.java) | N/A | PMD Rule: SystemPrintln |
 | Data Clumps          | Método | CastleMode.CastleMove               | [364-369](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java) | N/A | Revisión manual         |
 | Data Clumps          | Método | KingSideCastle.KingSideCastleMove   | [427-432](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java) | N/A | Revisión manual         |
 | Data Clumps          | Método | QueenSideCastle.QueenSideCastleMove | [459-464](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java) | N/A | Revisión manual         |
